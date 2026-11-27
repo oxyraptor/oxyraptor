@@ -80,7 +80,7 @@ I build AI systems, automation workflows and LLM powered tools.
   <table border="0" cellspacing="0" cellpadding="0">
     <tr>
       <td style="border: none;">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=oxyraptor&repo=DATA-Science&theme=radical&hide_border=true&bg_color=2a2b47&title_color=6e5774&text_color=ffffff"/>
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=oxyraptor&repo=ramp&theme=radical&hide_border=true&bg_color=2a2b47&title_color=6e5774&text_color=ffffff"/>
       </td>
       <td style="border: none; padding-left: 10px;">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=oxyraptor&repo=Fast-API&theme=radical&hide_border=true&bg_color=2a2b47&title_color=6e5774&text_color=ffffff"/>
