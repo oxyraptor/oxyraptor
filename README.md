@@ -18,8 +18,6 @@
 
 ## whoami
 
-**Developer · Nashik, Maharashtra, India**
-
 I build to understand what sits beneath the abstraction. I enjoy exploring technologies and learning new languages by making things that work.
 
 <a id="now-building"></a>
@@ -57,12 +55,6 @@ The goal is to understand the whole trip from incoming bytes to a valid HTTP res
 | Everyday tools | `Git` · `Docker` |
 
 **Current focus:** developing systems applications in Rust; **always exploring:** other technologies and languages.
-
-## education
-
-**BE in Artificial Intelligence & Machine Learning** · SPPU · 2026 · CGPA **7.79**
-
-## connect
 
 If you're building something interesting or learning by making, say hello.
 
