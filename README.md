@@ -20,7 +20,7 @@
 
 **Developer · Nashik, Maharashtra, India**
 
-I build to understand what sits beneath the abstraction: bytes on a socket, a route through a service, or a tool call inside an agent. I enjoy exploring technologies and learning new languages by making things that work.
+I build to understand what sits beneath the abstraction. I enjoy exploring technologies and learning new languages by making things that work.
 
 <a id="now-building"></a>
 
