@@ -1,54 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 370" role="img" aria-labelledby="title description">
   <title id="title">Mandar Jadhav - terminal profile</title>
-  <desc id="description">A terminal-style profile for Mandar Jadhav, Jr. AI Engineer.</desc>
+  <desc id="description">A terminal-style profile for Mandar Jadhav, Developer.</desc>
   <style>
     text { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace; }
-    .cursor { animation: blink 1s steps(2, start) infinite; }
-    @keyframes blink { to { opacity: 0; } }
   </style>
   <rect width="850" height="370" rx="14" fill="#f7f5fb"/>
   <rect x="1" y="1" width="848" height="368" rx="13" fill="none" stroke="#756781" stroke-width="1.5"/>
   <path d="M1 53h848" stroke="#756781" stroke-width="1"/>
   <path d="M1 53h848V1H14A13 13 0 0 0 1 14z" fill="#e7e1ef"/>
 
-  <circle cx="27" cy="27" r="6" fill="#dc3545"/>
-  <circle cx="49" cy="27" r="6" fill="#b77900"/>
-  <circle cx="71" cy="27" r="6" fill="#198754"/>
   <text x="425" y="32" text-anchor="middle" fill="#30283b" font-size="12">oxyraptor@github: ~</text>
 
   <path d="M310 73v229" stroke="#756781" stroke-width="1"/>
-  <g fill="#7136a0" font-size="13" text-anchor="middle" xml:space="preserve">
-    <text x="164" y="137"> OOO   X   X   Y   Y</text>
-    <text x="164" y="157">O   O   X X     Y Y</text>
-    <text x="164" y="177">O   O    X       Y</text>
-    <text x="164" y="197">O   O   X X      Y</text>
-    <text x="164" y="217"> OOO   X   X     Y</text>
+  <text x="32" y="84" fill="#197847" font-size="11.5">mandar@oxyraptor:~$</text>
+  <g transform="translate(74 123)" fill="#7136a0" shape-rendering="crispEdges" aria-label="OXY pixel logo">
+    <path d="M7 0h35v11H7z M0 11h7v55H0z M42 11h7v55h-7z M7 66h35v11H7z"/>
+    <path d="M56 0h7v11h-7z M98 0h7v11h-7z M63 11h7v11h-7z M91 11h7v11h-7z M70 22h7v11h-7z M84 22h7v11h-7z M77 33h7v11h-7z M70 44h7v11h-7z M84 44h7v11h-7z M63 55h7v11h-7z M91 55h7v11h-7z M56 66h7v11h-7z M98 66h7v11h-7z"/>
+    <path d="M112 0h7v11h-7z M154 0h7v11h-7z M119 11h7v11h-7z M147 11h7v11h-7z M126 22h7v11h-7z M140 22h7v11h-7z M133 33h7v11h-7z M133 44h7v11h-7z M133 55h7v11h-7z M133 66h7v11h-7z"/>
   </g>
   <text x="164" y="245" text-anchor="middle" fill="#201a2a" font-size="12" letter-spacing="1">[ MANDAR JADHAV ]</text>
-  <g aria-label="Six color swatches">
-    <rect x="91" y="267" width="22" height="12" rx="2" fill="#7136a0"/>
-    <rect x="119" y="267" width="22" height="12" rx="2" fill="#197847"/>
-    <rect x="147" y="267" width="22" height="12" rx="2" fill="#c24154"/>
-    <rect x="175" y="267" width="22" height="12" rx="2" fill="#946000"/>
-    <rect x="203" y="267" width="22" height="12" rx="2" fill="#087e8b"/>
-    <rect x="231" y="267" width="22" height="12" rx="2" fill="#3569a8"/>
-  </g>
-  <text x="91" y="296" fill="#30283b" font-size="10">01  02  03  04  05  06</text>
-
   <text x="336" y="84" fill="#7136a0" font-size="14" font-weight="700">mandar@oxyraptor</text>
   <path d="M336 94h482" stroke="#756781" stroke-width="1"/>
   <g font-size="10.5">
-    <text x="336" y="119" fill="#7136a0">Role:</text><text x="423" y="119" fill="#201a2a">Jr. AI Engineer @ NerdTech LLC</text>
+    <text x="336" y="119" fill="#7136a0">Role:</text><text x="423" y="119" fill="#201a2a">Developer</text>
     <text x="336" y="143" fill="#7136a0">Focus:</text><text x="423" y="143" fill="#201a2a">Agentic AI &amp; Scalable Backend Systems</text>
-    <text x="336" y="167" fill="#7136a0">Languages:</text><text x="423" y="167" fill="#201a2a">Python, Rust, SQL, JavaScript</text>
-    <text x="336" y="191" fill="#7136a0">Stack:</text><text x="423" y="191" fill="#201a2a">FastAPI, Django, LangGraph, LangChain</text>
-    <text x="336" y="215" fill="#7136a0">Infra:</text><text x="423" y="215" fill="#201a2a">Docker, PostgreSQL, SQLite, Git</text>
-    <text x="336" y="239" fill="#7136a0">Education:</text><text x="423" y="239" fill="#201a2a">BE in AIML — SPPU (2026)</text>
-    <text x="336" y="263" fill="#7136a0">Location:</text><text x="423" y="263" fill="#201a2a">Nashik, Maharashtra, India</text>
+    <text x="423" y="167" fill="#201a2a">Developing systems applications in Rust</text>
+    <text x="336" y="191" fill="#7136a0">Languages:</text><text x="423" y="191" fill="#201a2a">Rust, Python, SQL, JavaScript</text>
+    <text x="336" y="215" fill="#7136a0">Stack:</text><text x="423" y="215" fill="#201a2a">FastAPI, Django, LangGraph, LangChain</text>
+    <text x="336" y="239" fill="#7136a0">Exploring:</text><text x="423" y="239" fill="#201a2a">Other technologies</text>
+    <text x="336" y="263" fill="#7136a0">Education:</text><text x="423" y="263" fill="#201a2a">BE in AIML — SPPU (2026), 7.79 CGPA</text>
+    <text x="336" y="287" fill="#7136a0">Location:</text><text x="423" y="287" fill="#201a2a">Nashik, Maharashtra, India</text>
   </g>
 
   <path d="M22 322h806" stroke="#756781" stroke-width="1"/>
-  <text x="32" y="349" fill="#197847" font-size="11.5">mandar@oxyraptor:~$</text>
-  <text x="170" y="349" fill="#201a2a" font-size="11.5">neofetch --profile</text>
-  <rect class="cursor" x="299" y="337" width="8" height="15" rx="1" fill="#197847"/>
 </svg>
