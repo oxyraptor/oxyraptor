@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 380" role="img" aria-labelledby="title description">
+  <title id="title">Mandar Jadhav — terminal profile</title>
+  <desc id="description">A terminal-style profile card for Mandar Jadhav, AI Engineer.</desc>
+  <style>
+    text { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .enter { animation: enter .55s ease-out both; }
+    .line-1 { animation-delay: .08s; }
+    .line-2 { animation-delay: .16s; }
+    .line-3 { animation-delay: .24s; }
+    .line-4 { animation-delay: .32s; }
+    .line-5 { animation-delay: .40s; }
+    .line-6 { animation-delay: .48s; }
+    .line-7 { animation-delay: .56s; }
+    .cursor { animation: blink 1s steps(2, start) infinite; }
+    @keyframes enter { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes blink { to { opacity: 0; } }
+  </style>
+  <rect width="850" height="380" rx="18" fill="#231c35"/>
+  <rect x="1" y="1" width="848" height="378" rx="17" fill="none" stroke="#5b5271" stroke-width="2"/>
+  <path d="M1 57h848" stroke="#5b5271" stroke-width="1"/>
+
+  <circle cx="27" cy="29" r="6" fill="#ff6b7a"/>
+  <circle cx="49" cy="29" r="6" fill="#e9b86e"/>
+  <circle cx="71" cy="29" r="6" fill="#86c98b"/>
+  <text x="425" y="34" text-anchor="middle" fill="#d2c9df" font-size="13">oxyraptor@github: ~</text>
+
+  <rect x="22" y="73" width="218" height="281" rx="12" fill="#2a2b47"/>
+  <rect x="256" y="73" width="572" height="281" rx="12" fill="#2a2b47"/>
+  <circle cx="131" cy="177" r="67" fill="#231c35" stroke="#5b5271" stroke-width="1.5"/>
+  <path d="M89 202V151l24 31 24-31v51m12-51h27v34c0 12-7 19-18 19-8 0-14-4-18-10"
+        fill="none" stroke="#c7a8d1" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="131" y="275" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="700" letter-spacing="2">OXYRAPTOR</text>
+  <text x="131" y="298" text-anchor="middle" fill="#b9adc9" font-size="10" letter-spacing="1.4">AI / ML SYSTEMS</text>
+  <path d="M91 319h80" stroke="#6e5774" stroke-width="2" stroke-linecap="round"/>
+  <text x="131" y="339" text-anchor="middle" fill="#9487a5" font-size="9">BUILDING INTELLIGENT TOOLS</text>
+
+  <text x="278" y="96" fill="#c7a8d1" font-size="11" font-weight="700" letter-spacing="1.6">SYSTEM PROFILE</text>
+  <path d="M278 105h528" stroke="#5b5271" stroke-width="1"/>
+
+  <g font-size="12">
+    <g class="enter line-1">
+      <text x="279" y="130" fill="#b9adc9">user</text><text x="375" y="130" fill="#8f82a0">:</text><text x="390" y="130" fill="#ffffff">mandar@oxyraptor</text>
+    </g>
+    <g class="enter line-2">
+      <text x="279" y="160" fill="#b9adc9">role</text><text x="375" y="160" fill="#8f82a0">:</text><text x="390" y="160" fill="#ffffff">AI Engineer | BE in AIML</text>
+    </g>
+    <g class="enter line-3">
+      <text x="279" y="190" fill="#b9adc9">location</text><text x="375" y="190" fill="#8f82a0">:</text><text x="390" y="190" fill="#ffffff">India</text>
+    </g>
+    <g class="enter line-4">
+      <text x="279" y="220" fill="#b9adc9">languages</text><text x="375" y="220" fill="#8f82a0">:</text><text x="390" y="220" fill="#ffffff">Python, JavaScript, Java, SQL</text>
+    </g>
+    <g class="enter line-5">
+      <text x="279" y="250" fill="#b9adc9">core stack</text><text x="375" y="250" fill="#8f82a0">:</text><text x="390" y="250" fill="#ffffff" font-size="11.5">FastAPI, Django, CrewAI, LangChain, PyTorch</text>
+    </g>
+    <g class="enter line-6">
+      <text x="279" y="280" fill="#b9adc9">focus</text><text x="375" y="280" fill="#8f82a0">:</text><text x="390" y="280" fill="#ffffff" font-size="11.5">Agentic AI, LLM Apps, RAG Pipelines, Automation</text>
+    </g>
+    <g class="enter line-7">
+      <text x="279" y="310" fill="#b9adc9">infra</text><text x="375" y="310" fill="#8f82a0">:</text><text x="390" y="310" fill="#ffffff">Docker, AWS, PostgreSQL, MongoDB</text>
+    </g>
+  </g>
+
+  <text x="278" y="338" fill="#c7a8d1" font-size="12">$</text>
+  <rect class="cursor" x="292" y="326" width="8" height="15" rx="1" fill="#c7a8d1"/>
+</svg>

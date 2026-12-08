@@ -1,11 +1,11 @@
 <!-- HEADER -->
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:231c35,50:2a2b47,100:5b5271&height=150&section=header&text=Mandar%20Jadhav&fontSize=30&fontColor=ffffff&animation=fadeIn"/>
-</p>
-
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=2600&pause=900&color=6E5774&center=true&vCenter=true&width=900&lines=Fast+API;Django;Crew+AI;AI+Engineer;LLM+Applications;Agentic+AI+Workflows;FastAPI+Architecture;RAG+Pipelines+%7C+Automation"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oxyraptor/oxyraptor/main/terminal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oxyraptor/oxyraptor/main/terminal-light.svg">
+  <img alt="Mandar Jadhav's terminal-style AI engineer profile" src="https://raw.githubusercontent.com/oxyraptor/oxyraptor/main/terminal-dark.svg" width="850">
+</picture>
 </p>
 
 <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
