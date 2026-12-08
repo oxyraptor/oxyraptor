@@ -25,6 +25,13 @@
 
 <br/>
 
+### Live Profile Stats
+<!-- PROFILE_STATS:START -->
+- Commits this year: `updating`
+- Total public stars: `updating`
+- Latest public release: `updating`
+<!-- PROFILE_STATS:END -->
+
 <p align="right">
 <img align="right" width="220" src="https://github.com/oxyraptor/oxyraptor/blob/main/4f8d2eb9a158336ecfdf20f8357e9135.png"/>
 </p>
@@ -199,6 +206,14 @@ I build AI systems, automation workflows and LLM powered tools.
 <p align="center">
 <img src="https://raw.githubusercontent.com/oxyraptor/oxyraptor/main/snake.svg"/>
 </p>
+
+### Recent Visitors
+Leave a message in the [guestbook](https://github.com/oxyraptor/oxyraptor/issues/new?title=guestbook%3A%20%5Byour%20message%5D).
+<!-- GUESTBOOK:START -->
+```text
+No visitors yet. Be the first!
+```
+<!-- GUESTBOOK:END -->
 
 <h2> Connect with me <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="100px"> </h2>
 
