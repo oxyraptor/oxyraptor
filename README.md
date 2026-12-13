@@ -24,12 +24,10 @@ I build to understand what sits beneath the abstraction. I enjoy exploring techn
 
 ## now/building
 
-### Rust HTTP server · work in progress
+### reck: A Local Webhook & HTTP Traffic Inspector · work in progress
 
 ```text
-TCP request → parse → route → serialize response
-implemented  request parsing, method routing, client-error isolation
-learning     multithreading and more resilient error handling
+Build a self-hosted, terminal-based tool for inspecting incoming webhooks, replaying HTTP requests, and debugging local APIs—essentially a lightweight, open-source alternative to paid request-inspection tools.
 ```
 
 The goal is to understand the whole trip from incoming bytes to a valid HTTP response, one layer at a time.
