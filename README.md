@@ -27,10 +27,12 @@ I build to understand what sits beneath the abstraction. I enjoy exploring techn
 ### reck: A Local Webhook & HTTP Traffic Inspector · work in progress
 
 ```text
-Build a self-hosted, terminal-based tool for inspecting incoming webhooks, replaying HTTP requests, and debugging local APIs—essentially a lightweight, open-source alternative to paid request-inspection tools.
+Build a self-hosted, terminal-based tool for inspecting incoming webhooks,
+replaying HTTP requests, and debugging local APIs—essentially a lightweight,
+open-source alternative to paid request-inspection tools.
 ```
 
-The goal is to understand the whole trip from incoming bytes to a valid HTTP response, one layer at a time.
+The goal is to learn Raw TCP/HTTP parsing, concurrency, channels (mpsc/broadcast) for streaming live traffic to a UI, and memory-efficient buffering.
 
 ## selected-builds
 
